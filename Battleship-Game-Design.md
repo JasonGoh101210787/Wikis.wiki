@@ -22,20 +22,31 @@ The visual style is using more fictional art style, cartoon like battleship as w
 
 _Battleship Poster_
 
+
 ![Loading Screen](https://user-images.githubusercontent.com/55526227/65664604-40d06600-e06c-11e9-8829-d660e9dafa7c.jpg)
+
 _Loading Screen_
 
+
 ![Main Menu](https://user-images.githubusercontent.com/55526227/65664610-43cb5680-e06c-11e9-96c3-048ae3b662ab.jpg)
+
 _Main Menu_
 
+
 ![Fleet Selection](https://user-images.githubusercontent.com/55526227/65664612-44fc8380-e06c-11e9-80c7-89b0e5ff6d01.PNG)
+
 _Fleet Selection_
 
+
 ![In Game](https://user-images.githubusercontent.com/55526227/65664614-462db080-e06c-11e9-9656-f5458e9df0b5.jpg)
+
 _In Game_
 
+
 ![HighScores](https://user-images.githubusercontent.com/55526227/65664619-48900a80-e06c-11e9-830d-801f8a338079.jpg)
+
 _HighScores_
+
 
 ### 4. Description of each GUI listed in (3)
 ![Screen Flow](https://user-images.githubusercontent.com/55526227/65665307-ce608580-e06d-11e9-8241-b173a6cc1950.png)
