@@ -20,8 +20,8 @@ The visual style is using more fictional art style, cartoon like battleship as w
 ### 3. Graphical User Interface (possible screens)
 ![Poster](https://user-images.githubusercontent.com/55526227/65664596-3c0bb200-e06c-11e9-8fad-1660cf2aaebe.jpg)
 
-
 _Battleship Poster_
+
 
 
 ![Loading Screen](https://user-images.githubusercontent.com/55526227/65664604-40d06600-e06c-11e9-8829-d660e9dafa7c.jpg)
