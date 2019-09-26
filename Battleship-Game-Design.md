@@ -40,6 +40,16 @@ _HighScores_
 ![Screen Flow](https://user-images.githubusercontent.com/55526227/65665307-ce608580-e06d-11e9-8241-b173a6cc1950.png)
 
 ### 5. How to play a digital battleship game? (rules or mechanics)
+
+Rules for playing Battleship Game:
+
+1. Player has to select start option on the Main Menu Page.
+2. Player has to select his fleet (fleet can be customized according to players preference).
+3. Player has to attack the ships by selecting the ships that they want to target with the help of mouse or arrow keys.
+4. Player and CPU will get 5 shots.
+5. After 5 shots Scoreboard will be shown.
+6. Player can play again or quit the game.
+
 ### 6. Resources we need to prepare for battleship game (images, sounds)
         
 
