@@ -8,9 +8,11 @@ Members
 1. Lee Jia Jun
 
 ![Jason Goh](https://user-images.githubusercontent.com/55526379/65671923-bd6a4100-e07a-11e9-88cd-752be788c722.png)
+
 2. Jason Goh
 
 ![Robin](https://user-images.githubusercontent.com/55526379/65671912-b8a58d00-e07a-11e9-9b78-b5696a4ed74d.png)
+
 3. Robin Vashisht
 
 ### 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adopt?
