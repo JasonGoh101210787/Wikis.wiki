@@ -92,7 +92,8 @@ Sounds
 * Battleship Sinking Sound
 * Shooting Miss Sound
 * Battleship Explosion Sound
-(Source: [Source](https://www.pond5.com/sound-effects/1/battleship.html)
+
+(Source: [https://www.pond5.com/sound-effects/1/battleship.html](https://www.pond5.com/sound-effects/1/battleship.html)
 
 Images
 * Background grids
