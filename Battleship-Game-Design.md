@@ -43,7 +43,8 @@ _HighScores_
 2. The second image is the Loading Screen or the Splash Screen before entering the Main Menu of the game.
 3. The next image is the Main Menu where the user can navigate themselves to play the game, profile, rewards, settings, view the game channel and the club.
 4. The fleet selection page allows the user to choose the clan, the battleship that the user wish to send to battle. After the pairing is done, the opponent will be show on the fleet selection screen.
-5. In the game
+5. This image show that where the user play the game. The rules for playing the Battleship Game will be explained in (5).
+6. The last image shows the highscores and the leaderboard of the game. The leaderboard scores are collected from players  all around the globe.
 
 ### 5. How to play a digital battleship game? (rules or mechanics)
 
