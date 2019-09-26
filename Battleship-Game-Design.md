@@ -53,6 +53,7 @@ _In Game_
 ![HighScores](https://user-images.githubusercontent.com/55526227/65664619-48900a80-e06c-11e9-830d-801f8a338079.jpg)
 
 _HighScores_
+(Sources: [https://www.ubisoft.com/en-us/game/battleship/](https://www.ubisoft.com/en-us/game/battleship/))
 
 
 ### 4. Description of each GUI listed in (3)
@@ -93,7 +94,7 @@ Sounds
 * Shooting Miss Sound
 * Battleship Explosion Sound
 
-(Source: [https://www.pond5.com/sound-effects/1/battleship.html](https://www.pond5.com/sound-effects/1/battleship.html)
+(Source: [https://www.pond5.com/sound-effects/1/battleship.html](https://www.pond5.com/sound-effects/1/battleship.html))
 
 Images
 * Background grids
