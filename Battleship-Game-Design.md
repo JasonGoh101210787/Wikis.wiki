@@ -76,6 +76,8 @@ Images
 * Background grids
 * Main Menu images
 * Ship images
+* Victory image
+* Defeat image
 
         
 
