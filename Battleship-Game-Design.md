@@ -51,6 +51,28 @@ Rules for playing Battleship Game:
 6. Player can play again or quit the game.
 
 ### 6. Resources we need to prepare for battleship game (images, sounds)
+
+Each player has two 10x10 grids, one of grids is for the arrangement of the players own battleships and to record their opponents hits whilst the other grid is for recording the players own shot/hits. At the start of the game both players begin secretly arranging their ships on their own grids. Players must arrange all five ships (of varying sizes) either vertically or horizontally on the grid. After both players complete this initial stage the game then proceeds through a series of turn based actions. A player guesses a coordinate that they think is occupied by an enemy ship and then announces this coordinate to the other player. The other player must announce whether the opponent's guess was a "hit" or "miss", both players record this on their respective grids. When all of the squares of a ship have been hit the ship has "sunk". If all of a player's ships have sunk the game is over and their opponent wins.
+
+### 6. Resources we need to prepare for battleship game (images, sounds)
+
+Sounds
+* Main Menu Music
+* Selection Sound
+* Dramatic In-game Music
+* Shooting Bullet Sound
+* Announcer Sound
+* Enemy Executed Sound
+* Score sound
+* Battleship Sinking Sound
+* Shooting Miss Sound
+* Battleship Explosion Sound
+
+Images
+* Background grids
+* Main Menu images
+* Ship images
+
         
 
 
