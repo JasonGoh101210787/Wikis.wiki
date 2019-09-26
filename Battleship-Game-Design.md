@@ -38,6 +38,11 @@ _HighScores_
 
 ### 4. Description of each GUI listed in (3)
 ![Screen Flow](https://user-images.githubusercontent.com/55526227/65665307-ce608580-e06d-11e9-8241-b173a6cc1950.png)
+![Screen Flow](https://user-images.githubusercontent.com/55526227/65665307-ce608580-e06d-11e9-8241-b173a6cc1950.png)
+1. The first image is the poster of the Battleship Game which will be printed on the products and posted online for online purchases.
+2. The second image is the Loading Screen or the Splash Screen before entering the Main Menu of the game.
+3. The next image is the Main Menu where the user can navigate themselves to play the game, profile, rewards, settings, view the game channel and the club.
+4.
 
 ### 5. How to play a digital battleship game? (rules or mechanics)
 
