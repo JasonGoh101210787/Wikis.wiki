@@ -18,6 +18,24 @@ Visual Style:
 The visual style is using more fictional art style, cartoon like battleship as well as the environments and map types.
 
 ### 3. Graphical User Interface (possible screens)
+![Poster](https://user-images.githubusercontent.com/55526227/65664596-3c0bb200-e06c-11e9-8fad-1660cf2aaebe.jpg)
+Battleship Poster
+
+![Loading Screen](https://user-images.githubusercontent.com/55526227/65664604-40d06600-e06c-11e9-8829-d660e9dafa7c.jpg)
+Loading Screen
+
+![Main Menu](https://user-images.githubusercontent.com/55526227/65664610-43cb5680-e06c-11e9-96c3-048ae3b662ab.jpg)
+Main Menu
+
+![Fleet Selection](https://user-images.githubusercontent.com/55526227/65664612-44fc8380-e06c-11e9-80c7-89b0e5ff6d01.PNG)
+Fleet Selection
+
+![In Game](https://user-images.githubusercontent.com/55526227/65664614-462db080-e06c-11e9-9656-f5458e9df0b5.jpg)
+In Game
+
+![HighScores](https://user-images.githubusercontent.com/55526227/65664619-48900a80-e06c-11e9-830d-801f8a338079.jpg)
+HighScores
+
 ### 4. Description of each GUI listed in (3)
 ### 5. How to play a digital battleship game? (rules or mechanics)
 ### 6. Resources we need to prepare for battleship game (images, sounds)
