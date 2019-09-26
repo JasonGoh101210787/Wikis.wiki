@@ -2,7 +2,10 @@
 ![Swinburne Logo](https://user-images.githubusercontent.com/55526379/65663251-d7028d00-e068-11e9-8aef-5451973941c2.png)
 
 ## Team 05
-Members 1. Lee Jia Jun
+Members 
+
+![Tix Lee Jia Jun](https://user-images.githubusercontent.com/55526379/65671555-0968b600-e07a-11e9-8221-9e916f5129d7.png)
+1. Lee Jia Jun
         2. Jason Goh
         3. Robin Vashisht
 
